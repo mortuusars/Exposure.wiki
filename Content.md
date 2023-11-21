@@ -1,5 +1,5 @@
 # Camera
-<div align=center><a href="https://www.curseforge.com/minecraft/mc-mods/chalk"><img src="https://github.com/mortuusars/Exposure/assets/65141267/6a331159-8cb3-4a53-a93a-c35e94d742c6" width="400"><a></div>
+<div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/6a331159-8cb3-4a53-a93a-c35e94d742c6" width="400"></div>
 
 _Centerpiece of the mod._ <br><br>
 To take photographs with a **Camera** you'll need a Film Roll. To insert it, open camera [attachments](https://github.com/mortuusars/Exposure/wiki/Content/_edit#attachments) menu with `sneak+use`. Then just use the **Camera** to look through the **Viewfinder** and compose you shots. 
@@ -19,8 +19,8 @@ There are 4 attachments you can put on/in the camera:
 - Filter - changes how camera sees the world
 
 # Photograph
-<div align=center><a href="https://www.curseforge.com/minecraft/mc-mods/chalk"><img src="https://github.com/mortuusars/Exposure/assets/65141267/3c8f4727-b26d-4202-84de-fce476c30552" width="400"><a></div>
-<div align=center><a href="[https://www.curseforge.com/minecraft/mc-mods/chalk"><img src="https://github.com/mortuusars/Exposure/assets/65141267/3c8f4727-b26d-4202-84de-fce476c30552](https://github.com/mortuusars/Exposure/assets/65141267/8b2e8bcb-610f-4cca-b556-95e9447556ee)" width="400"><a></div>
+<div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/3c8f4727-b26d-4202-84de-fce476c30552" width="400"></div>
+<div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/4032b76e-ecb2-4528-9ee5-a2069d3ef774" width="400"></div>
 
 Final result of the process. Can be placed on a wall, in the Item Frame or shared with friends.<br>
 _Tip: use Shears on the hanging Photograph (not in Item Frame) to cut away the paper._
