@@ -10,6 +10,8 @@ While looking through **Viewfinder**, press `sneak` button to open the **Camera 
 - Turn on/off Flash (if installed)
 - See current Focal Length and Frames count
 
+For those who want to be the main subject of a photo - there is a selfie mode. Accessed by the F5 key (by default). When looking through Viewfinder - F5 will toggle only between first-person and third-person-front views.
+
 # Attachments
 
 There are 4 attachments you can put on/in the camera:
