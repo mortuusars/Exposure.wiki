@@ -1,5 +1,7 @@
 ### Use in quests
-Photograph item contains a fair amount of additional information:  Position, Dimension, Biome, Weather, Light Level, etc. But most interesting is the entities that were captured in the photo.<br> Mods like KubeJS can be used to process this info and do various interesting things with it. 
+Photograph item contains a fair amount of additional information:  Position, Dimension, Biome, Weather, Light Level, etc. But most interesting is the entities that were captured in the photo.<br> Mods like KubeJS can be used to process this info and do various interesting things with it.
+
+
 For simple quests - Photograph will contain a boolean NBT-tag for every entity that was captured which will look like this: `"minecraft:warden":true`.<br>
 This can be used in FTBQuests, for example, to create a quest where a player needs to take a photo of the specific entity.
 
