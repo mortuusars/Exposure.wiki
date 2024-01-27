@@ -18,7 +18,7 @@ There are 4 attachments you can put on/in the camera:
 - Film - lets you capture the light
 - Lens - allows to zoom in further
 - Flash - illuminates nearby area
-- Filter - changes how camera sees the world
+- Filter - changes how camera sees the world - [Custom Filters](https://github.com/mortuusars/Exposure/wiki/Additional-Information#custom-filters)
 
 # Photograph
 <div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/3c8f4727-b26d-4202-84de-fce476c30552" width="400"></div>
