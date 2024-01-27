@@ -16,8 +16,8 @@ For those who want to be the main subject of a photo - there is a selfie mode. A
 
 There are 4 attachments you can put on/in the camera:
 - Film - lets you capture the light
-- Lens - allows to zoom in further
-- Flash - illuminates nearby area
+- Flash - illuminates nearby area - [Custom Flashes](https://github.com/mortuusars/Exposure/wiki/Additional-Information/#custom-flashes)
+- Lens - allows to zoom in further - [Custom Lenses](https://github.com/mortuusars/Exposure/wiki/Additional-Information/#custom-lenses)
 - Filter - changes how camera sees the world - [Custom Filters](https://github.com/mortuusars/Exposure/wiki/Additional-Information#custom-filters)
 
 # Photograph
