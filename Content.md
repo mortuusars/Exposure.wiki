@@ -27,6 +27,15 @@ There are 4 attachments you can put on/in the camera:
 Final result of the process. Can be placed on a wall, in the Item Frame or shared with friends.<br>
 _Tip: use Shears on the hanging Photograph (not in Item Frame) to cut away the paper._
 
+## Aged Photograph
+<div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/2b6174ba-b999-4a2c-b05e-cb8499f3fb3f" width="400"></div>
+
+Photograph with a sepia-like effect. Looks pretty classy if you ask me. 
+Created by crafting a Photograph with brown dye (`#exposure:photo_agers`)
+
+# Photo Album
+
+
 # Lightroom
 Used to print the Photographs from film negatives. Requires paper and dyes for every print.<br>
 
