@@ -34,3 +34,11 @@ _Angle brackets indicate placeholder for a value._
 ---
 
 #### `/exposure debug clearRenderingCache` - Clears rendering cache of exposures. Literally. I'm not sure it's helpful to anyone except me (when developing). 
+
+---
+<br>
+
+## Shaders
+
+#### `/shader apply <player selector> <shaderLocation>` - allows applying loaded shaders (the ones used in filters and others). Available shaders will be shown as autocomplete suggestions.
+#### `/shader remove <player selector>` - cancels applied shader effect.
