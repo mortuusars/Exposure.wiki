@@ -9,7 +9,11 @@ _Angle brackets indicate placeholder for a value._
 
 # Commands:
 
-#### `/exposure debug clearRenderingCache` - Clears rendering cache of exposures. Literally. I'm not sure it's helpful to anyone except me (when developing). 
+#### `/exposure load [withDithering] <size> <path> <id>` - loads exposure from a file.
+- `[withDithering]` - _literal_ - self explanatory.
+- `<size>` - _number_ - resolution of the loaded exposure. _Photos taken by the camera have size of 320px_
+- `<path>` - _string_ - filepath to the image. Pay attention to slashes.
+- `<id>` - _string_ - name for this exposure. This is then referenced in photographs, film, etc, to show the image.
 
 ---
 
@@ -19,15 +23,14 @@ _Angle brackets indicate placeholder for a value._
 
 ---
 
-#### `/exposure expose [<size>]` - Basically takes a screenshot, but with Exposure's processing (square crop, dithering). Saved into `<instance>/exposures/<world>` folder. When size is omitted - image size would be 
+#### `/exposure expose [<size>]` - Basically takes a screenshot, but with Exposure's processing (square crop, dithering). Saved into `<instance>/exposures/<world>` folder. When size is omitted - image size would be minecraft window height (or width, wichever is smaller).
 
 ---
 
-#### `/exposure load [withDithering] <size> <path> <id>` - loads exposure from a file.
-- `[withDithering]` - _literal_ - self explanatory.
-- `<size>` - _number_ - resolution of the loaded exposure. _Photos taken by the camera have size of 320px_
-- `<path>` - _string_ - filepath to the image. Pay attention to slashes.
-- `<id>` - _string_ - name for this exposure. This is then referenced in photographs, film, etc, to show the image.
+#### `/exposure export id|all` - Exports exposure(s) to the `<world>/exposures` folder. _Note: When playing on a remove server - this folder will not be on your PC (unless it's hosted on your PC, then it will be)_
+- `id <id>` - id of the exposure to export.
+- `all` - all exposures stored on the server will be exported.
 
 ---
 
+#### `/exposure debug clearRenderingCache` - Clears rendering cache of exposures. Literally. I'm not sure it's helpful to anyone except me (when developing). 
