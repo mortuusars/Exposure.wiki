@@ -1,5 +1,5 @@
 # Camera
-<div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/6a331159-8cb3-4a53-a93a-c35e94d742c6" width="400"></div>
+<div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/6a331159-8cb3-4a53-a93a-c35e94d742c6" width="500"></div>
 
 _Centerpiece of the mod._ <br><br>
 To take photographs with a **Camera** you'll need a Film Roll. To insert it, open camera [attachments](https://github.com/mortuusars/Exposure/wiki/Content/_edit#attachments) menu with `sneak+use`. Then just use the **Camera** to look through the **Viewfinder** and compose you shots. 
@@ -11,7 +11,7 @@ While looking through **Viewfinder**, press `sneak` button to open the **Camera 
 - See current Focal Length and Frames count
 
 For those who want to be the main subject of a photo - there is a selfie mode. Accessed by the F5 key (by default). When looking through Viewfinder - F5 will toggle only between first-person and third-person-front views.
-
+<br><br>
 # Attachments
 
 There are 4 attachments you can put on/in the camera:
@@ -19,23 +19,28 @@ There are 4 attachments you can put on/in the camera:
 - Flash - illuminates nearby area - [Custom Flashes](https://github.com/mortuusars/Exposure/wiki/Additional-Information/#custom-flashes)
 - Lens - allows to zoom in further - [Custom Lenses](https://github.com/mortuusars/Exposure/wiki/Additional-Information/#custom-lenses)
 - Filter - changes how camera sees the world - [Custom Filters](https://github.com/mortuusars/Exposure/wiki/Additional-Information#custom-filters)
-
+<br><br>
 # Photograph
-<div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/3c8f4727-b26d-4202-84de-fce476c30552" width="400"></div>
-<div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/4032b76e-ecb2-4528-9ee5-a2069d3ef774" width="400"></div>
+<div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/3c8f4727-b26d-4202-84de-fce476c30552" width="500"></div>
+<div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/4032b76e-ecb2-4528-9ee5-a2069d3ef774" width="500"></div>
 
 Final result of the process. Can be placed on a wall, in the Item Frame or shared with friends.<br>
 _Tip: use Shears on the hanging Photograph (not in Item Frame) to cut away the paper._
-
+<br><br>
 ## Aged Photograph
-<div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/2b6174ba-b999-4a2c-b05e-cb8499f3fb3f" width="400"></div>
+<div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/2b6174ba-b999-4a2c-b05e-cb8499f3fb3f" width="700"></div>
 
-Photograph with a sepia-like effect. Looks pretty classy if you ask me. 
-Created by crafting a Photograph with brown dye (`#exposure:photo_agers`)
-
+**Photograph** with a sepia-like effect. Looks pretty classy if you ask me. 
+Created by crafting a **Photograph** with **brown dye** (`#exposure:photo_agers`)
+<br><br>
 # Photo Album
+<div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/35e02128-d304-4123-a8b5-8ec147737e68" width="800"></div>
 
-
+- Crafted by combining **Book and Quill** with **Phantom Membrane**
+- Can have up to **16** pages. Page can have a **Photograph** and some text under it
+- Can be placed on a **Lectern** and in a **Chiseled Bookshelf**
+- Can be signed to give it a name and prevent editing the **Album** in any way
+<br><br>
 # Lightroom
 Used to print the Photographs from film negatives. Requires paper and dyes for every print.<br>
 
