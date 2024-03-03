@@ -6,8 +6,7 @@ __All commands require level 2 (gamemaster) permissions.__
 _Square brackets indicate that the argument is optional._<br>
 _Angle brackets indicate placeholder for a value._
 
-
-# Commands:
+---
 
 #### `/exposure load [withDithering] <size> <path> <id>` - loads exposure from a file.
 - `[withDithering]` - _literal_ - self explanatory.
