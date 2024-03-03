@@ -5,5 +5,8 @@
 
 <div align=center>
 <a href="https://github.com/mortuusars/Exposure/wiki/Content">Content<a>
+-
+<a href="https://github.com/mortuusars/Exposure/wiki/Commands">Commands<a>
+-
 <a href="https://github.com/mortuusars/Exposure/wiki/Additional-Information">Additional Info<a>
 </div>
