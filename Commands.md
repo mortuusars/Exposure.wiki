@@ -26,7 +26,7 @@ _Angle brackets indicate placeholder for a value._
 
 ---
 
-#### `/exposure export id|all` - Exports exposure(s) to the `<world>/exposures` folder. _Note: When playing on a remove server - this folder will not be on your PC (unless it's hosted on your PC, then it will be)_
+#### `/exposure export id|all` - Exports exposure(s) to the `<world>/exposures` folder. _Note: When playing on a remote server - this folder will not be on your PC (unless it's hosted on your PC, then it will be)_
 - `id <id>` - id of the exposure to export.
 - `all` - all exposures stored on the server will be exported.
 
