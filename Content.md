@@ -33,6 +33,11 @@ _Tip: use Shears on the hanging Photograph (not in Item Frame) to cut away the p
 **Photograph** with a sepia-like effect. Looks pretty classy if you ask me. 
 Created by crafting a **Photograph** with **brown dye** (`#exposure:photo_agers`)
 <br><br>
+## Chromatic Photograph
+<div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/b708732e-12ce-4eca-92ca-da0c995f4824" width="700"></div>
+
+**Photograph** printed using mysterious process of isolating color channels and printing them one by one.
+<br><br>
 # Photo Album
 <div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/35e02128-d304-4123-a8b5-8ec147737e68" width="800"></div>
 
