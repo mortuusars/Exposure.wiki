@@ -19,17 +19,63 @@ Any item can be added to `exposure:flashes` tag to make it behave like a flash w
 ---
 
 ### Custom Lenses 🔍
-To add a custom lens, you would need to add the item to `exposure:lenses` tag, and edit the config to specify what focal range this lens has. Config allows you to create a lens/edit existing to values beyond the defaults. So you can make a ultrawide lens or make one that zooms even further, or both in one lens.
+Since 1.5.0, lenses configuration is now data-driven. 
+<br>
+[Example Datapack](https://github.com/mortuusars/Exposure/tree/1.20.1/example_custom_lenses_datapack)
+
+#### Datapack creation:
+To add a custom lens, create a `.json` file and place it in `data/exposure/lenses` folder.
+You would need a file for each focal range you want to have.
+
+Example json:
+```json
+{
+  "item": {
+    "item": "minecraft:glass"
+  },
+  "focal_range": {
+    "min": 10,
+    "max": 18
+  }
+}
+```
+
+- `item`: is an Ingredient, same as in recipes. All things applied: tags, nbt matching, etc.
+- `focal_range`: Limits are: 10-300.
+ 
+#### NOTE: 
+To be able to place the item in lens slot on the Camera, you would need to add the item to `exposure:lenses` tag. This can be done in the same datapack or with KubeJS/CraftTweaker.
 
 ---
 
 ### Custom Filters ⏹️
 You can add custom Camera filter with different effects. This will howewer require some knowledge of minecraft shaders. 
 
-To do this, you'll need to add desired item to the `exposure:filters` tag. This allows the item into Camera's filter slot.<br>
-Next - create a custom shader and place it into the `assets/exposure/shaders/post` folder. The shader should have the same name as the item's registry name (without namespace): `iron_trapdoor.json`, `honey_block.json`, etc.
+
+Since 1.5.0, filters configuration is data-driven. The process is similar to lenses, but with a resourcepack instead of a datapack.<br>
+[Example Resource Pack](https://github.com/mortuusars/Exposure/tree/1.20.1/example_custom_filters_resourcepack)
+
+#### Resource Pack creation:
+To add a custom filter, create a `.json` file and place it in `assets/exposure/filters` folder.
+
+Example json:
+```json
+{
+  "item": {
+    "item": "minecraft:spider_eye"
+  },
+  "shader": "minecraft:shaders/post/spider.json"
+}
+```
+
+- `item`: is an Ingredient, same as in recipes. All things applied: tags, nbt matching, etc.
+- `shader`: location of the shader for this filter. 
+_Hint: use `/shader apply @s <shader>` command to preview the shader as you're making it. This command will also show you all available shaders (there's several cool ones in vanilla. And mods can have them as well)_
 
 If you want to create a simple shader that changes color/tint etc - look at included Exposure's shaders, with a bit of tinkering, you'll be able to create one no problem (hopefully). For complex shaders - may the light help you.
+
+#### NOTE: 
+To be able to place the item in filter slot on the Camera, you would need to add the item to `exposure:filters` tag. This can be done with a datapack or with KubeJS/CraftTweaker.
 
 ---
 
