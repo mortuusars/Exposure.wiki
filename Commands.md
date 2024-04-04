@@ -1,7 +1,7 @@
 Exposure has several commands that can be useful for pack/map devs or just debugging.
 
 _Note:_<br>
-__All commands require level 2 (gamemaster) permissions.__
+__All commands require level 2 (gamemaster) permissions. "export" requires level 3 permissions. __
 
 _Square brackets indicate that the argument is optional._<br>
 _Angle brackets indicate placeholder for a value._
@@ -26,9 +26,11 @@ _Angle brackets indicate placeholder for a value._
 
 ---
 
-#### `/exposure export id|all` - Exports exposure(s) to the `<world>/exposures` folder. _Note: When playing on a remote server - this folder will not be on your PC (unless it's hosted on your PC, then it will be)_
+#### `/exposure export id|all [<size>] [<look>]` - Exports exposure(s) to the `<world>/exposures` folder. _Note: When playing on a remote server - this folder will not be on your PC (unless it's hosted on your PC, then it will be)_
 - `id <id>` - id of the exposure to export.
 - `all` - all exposures stored on the server will be exported.
+- `<size>` - Multiplier to the size of an image. `X1/X2/X3/X4`
+- `<look>` - Style of an image. `regular/aged/negative/negative_film`
 
 ---
 
