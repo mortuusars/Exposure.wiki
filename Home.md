@@ -3,9 +3,16 @@
 <p>Welcome to the Exposure wiki!</p>  
 </div>
 
+<div align=center><a href="https://github.com/mortuusars/Exposure/wiki/Content#camera">Camera<a></div>
+<div align=center><a href="https://github.com/mortuusars/Exposure/wiki/Content#photograph">Photograph<a></div>
+<div align=center><a href="https://github.com/mortuusars/Exposure/wiki/Content#aged-photograph">Aged Photograph<a></div>
+<div align=center><a href="https://github.com/mortuusars/Exposure/wiki/Content#chromatic-photograph">Chromatic Photograph<a></div>
+<div align=center><a href="https://github.com/mortuusars/Exposure/wiki/Content#photo-album">Photo Album<a></div>
+<div align=center><a href="https://github.com/mortuusars/Exposure/wiki/Content#lightroom">Lightroom<a></div>
+
+<br>
+
 <div align=center>
-<a href="https://github.com/mortuusars/Exposure/wiki/Content">Content<a>
--
 <a href="https://github.com/mortuusars/Exposure/wiki/Commands">Commands<a>
 -
 <a href="https://github.com/mortuusars/Exposure/wiki/Additional-Information">Additional Info<a>
