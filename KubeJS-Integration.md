@@ -37,3 +37,5 @@ Available methods/properties:
 - `getEntity()/getPlayer()` - player that used a Camera
 - `getCameraStack()` - Camera item stack that was used
 - `getFrame()` - NBT-tag with frame data
+
+*Same events are available as regular java forge/fabric events*
