@@ -9,6 +9,7 @@
 <div align=center><a href="https://github.com/mortuusars/Exposure/wiki/Content#chromatic-photograph">Chromatic Photograph<a></div>
 <div align=center><a href="https://github.com/mortuusars/Exposure/wiki/Content#photo-album">Photo Album<a></div>
 <div align=center><a href="https://github.com/mortuusars/Exposure/wiki/Content#lightroom">Lightroom<a></div>
+<div align=center><a href="https://github.com/mortuusars/Exposure/wiki/Content#interplanar-projector">Interplanar Projector<a></div>
 
 <br>
 
