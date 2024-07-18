@@ -54,3 +54,6 @@ Redstone:
 - After the print - next frame will become selected.
    - After printing last frame - Lightroom will eject the negative through the front. _(can be prevented by blocking front side with a non-transparent block)_
 - This allows you to fully automate printing of the Photographs.
+
+# Interplanar Projector
+-asd
