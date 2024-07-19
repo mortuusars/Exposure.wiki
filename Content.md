@@ -26,9 +26,8 @@ There are 4 attachments you can put on/in the camera:
 
 # Photograph
 <div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/3c8f4727-b26d-4202-84de-fce476c30552" width="500"></div>
-<div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/4032b76e-ecb2-4528-9ee5-a2069d3ef774" width="500"></div>
 
-Final result of the process. Can be placed in a [] or shared with friends.<br>
+Final result of the process. Can be placed in a [Photograph Frame](https://github.com/mortuusars/Exposure/wiki/Content#photograph-frame), [Photo Album](https://github.com/mortuusars/Exposure/wiki/Content#photo-album) or shared with friends.
 
 <br>
 
