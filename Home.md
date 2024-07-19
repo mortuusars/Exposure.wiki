@@ -18,7 +18,7 @@
 -
 <a href="https://github.com/mortuusars/Exposure/wiki/KubeJS-Integration">KubeJS Integration<a>
 -
-<a href="https://github.com/mortuusars/Exposure/wiki/Additional-Information">Customization<a>
+<a href="https://github.com/mortuusars/Exposure/wiki/Customization">Customization<a>
 </div>
 
 <div align=center>
