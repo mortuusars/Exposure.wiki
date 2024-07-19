@@ -11,7 +11,9 @@ While looking through **Viewfinder**, press `sneak` button to open the **Camera 
 - See current Focal Length and Frames count
 
 For those who want to be the main subject of a photo - there is a selfie mode. Accessed by the F5 key (by default). When looking through Viewfinder - F5 will toggle only between first-person and third-person-front views.
-<br><br>
+
+<br>
+
 # Attachments
 
 There are 4 attachments you can put on/in the camera:
@@ -19,25 +21,32 @@ There are 4 attachments you can put on/in the camera:
 - Flash - illuminates nearby area - [Custom Flashes](https://github.com/mortuusars/Exposure/wiki/Additional-Information/#custom-flashes)
 - Lens - allows to zoom in further - [Custom Lenses](https://github.com/mortuusars/Exposure/wiki/Additional-Information/#custom-lenses)
 - Filter - changes how camera sees the world - [Custom Filters](https://github.com/mortuusars/Exposure/wiki/Additional-Information#custom-filters)
-<br><br>
+
+<br>
+
 # Photograph
 <div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/3c8f4727-b26d-4202-84de-fce476c30552" width="500"></div>
 <div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/4032b76e-ecb2-4528-9ee5-a2069d3ef774" width="500"></div>
 
-Final result of the process. Can be placed on a wall, in the Item Frame or shared with friends.<br>
-_Tip: use Shears on the hanging Photograph (not in Item Frame) to cut away the paper._
-<br><br>
+Final result of the process. Can be placed in a [] or shared with friends.<br>
+
+<br>
+
 ## Aged Photograph
 <div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/2b6174ba-b999-4a2c-b05e-cb8499f3fb3f" width="700"></div>
 
 **Photograph** with a sepia-like effect. Looks pretty classy if you ask me. 
 Created by crafting a **Photograph** with **brown dye** (`#exposure:photo_agers`)
-<br><br>
+
+<br>
+
 ## Chromatic Photograph
 <div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/b708732e-12ce-4eca-92ca-da0c995f4824" width="700"></div>
 
 **Photograph** printed using mysterious process of isolating color channels and printing them one by one.
-<br><br>
+
+<br>
+
 # Photo Album
 <div align=center><img src="https://github.com/mortuusars/Exposure/assets/65141267/35e02128-d304-4123-a8b5-8ec147737e68" width="800"></div>
 
@@ -54,7 +63,9 @@ Redstone:
 - After the print - next frame will become selected.
    - After printing last frame - Lightroom will eject the negative through the front. _(can be prevented by blocking front side with a non-transparent block)_
 - This allows you to fully automate printing of the Photographs.
-<br><br>
+
+<br>
+
 # Interplanar Projector
 Special filter for the Camera, that allows loading images from a file on player's PC.
 - To load the image - rename the **Projector** to a file path in an anvil, then expose a film with the filter attached.
@@ -65,3 +76,12 @@ Special filter for the Camera, that allows loading images from a file on player'
     - **Dithered** with add grain to the image same way the regular photographs do.
     - **Clear** is useful when you want to load already dithered images (photographs from other worlds, for example).
 - **Projector** is consumed on use (make sure that path is correct, as it will be consumed even if image wasn't loaded).
+
+<br>
+
+# Photograph Frame
+Fancy display for your Photographs.
+- Has three sizes: **1x1**, **2x2**, **3x3**. 
+- Placed similar to Paintings, in that it would fill all available space that it can. But unlike a Painting, **Photograph Frame** can be placed on floor and ceiling as well.
+- Use an Axe on a frame to remove the border. Apply a Stick to it to restore the border.
+- Use a Glow Ink Sac on a frame to make it glow.
