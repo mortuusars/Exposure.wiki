@@ -54,6 +54,14 @@ Redstone:
 - After the print - next frame will become selected.
    - After printing last frame - Lightroom will eject the negative through the front. _(can be prevented by blocking front side with a non-transparent block)_
 - This allows you to fully automate printing of the Photographs.
-
+<br><br>
 # Interplanar Projector
--asd
+Special filter for the Camera, that allows loading images from a file on player's PC.
+- To load the image - rename the **Projector** to a file path in an anvil, then expose a film with the filter attached.
+    - File path should be an **absolute** path to the file: `D:/Images/cat.png`. Extension is not required.
+    - Most popular image formats are supported (png, jpg, bmp, gif (will not be animated), and some others).
+    - Transparency is supported, but only if the pixel is fully transparent.
+- Projector has two modes: **Dithered** and **Clear**. 
+    - **Dithered** with add grain to the image same way the regular photographs do.
+    - **Clear** is useful when you want to load already dithered images (photographs from other worlds, for example).
+- **Projector** is consumed on use (make sure that path is correct, as it will be consumed even if image wasn't loaded).
