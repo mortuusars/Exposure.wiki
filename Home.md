@@ -20,3 +20,7 @@
 -
 <a href="https://github.com/mortuusars/Exposure/wiki/Additional-Information">Additional Info<a>
 </div>
+
+<div align=center>
+<a href="https://github.com/mortuusars/Exposure/wiki/For-Developers">For Developers<a>
+</div>
