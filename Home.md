@@ -1,5 +1,5 @@
 <div align=center>
-<a href="https://www.curseforge.com/minecraft/mc-mods/exposure"><img src="https://i.imgur.com/asmyqeA.png" width="256"><a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/exposure"><img src="https://raw.githubusercontent.com/mortuusars/resources/main/media/exposure/main-512.png" width="256"><a>
 <p>Welcome to the Exposure wiki!</p>  
 </div>
 
