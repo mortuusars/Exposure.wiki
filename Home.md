@@ -3,6 +3,8 @@
 <p>Welcome to the Exposure wiki!</p>  
 </div>
 
+<div align=center><h3><a href="https://moddedmc.wiki/en/project/exposure/docs">1.21 Wiki<a></h3></div><br>
+
 <div align=center><a href="https://github.com/mortuusars/Exposure/wiki/Content#camera">Camera<a></div>
 <div align=center><a href="https://github.com/mortuusars/Exposure/wiki/Content#photograph">Photograph<a></div>
 <div align=center><a href="https://github.com/mortuusars/Exposure/wiki/Content#aged-photograph">Aged Photograph<a></div>
