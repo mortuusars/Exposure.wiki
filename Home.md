@@ -1,9 +1,9 @@
 <div align=center>
-<a href="https://www.curseforge.com/minecraft/mc-mods/exposure"><img src="https://raw.githubusercontent.com/mortuusars/resources/main/media/exposure/main-512.png" width="256"><a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/exposure"><img src="https://raw.githubusercontent.com/mortuusars/resources/main/media/exposure/main.png" width="256"><a>
 <p>Welcome to the Exposure wiki!</p>  
 </div>
 
-<div align=center><h3><a href="https://moddedmc.wiki/en/project/exposure/docs">1.21 Wiki<a></h3></div><br>
+<div align=center><h3>Wiki for versions above 1.7: <a href="https://moddedmc.wiki/en/project/exposure/docs">Current Wiki<a></h3></div><br>
 
 <div align=center><a href="https://github.com/mortuusars/Exposure/wiki/Content#camera">Camera<a></div>
 <div align=center><a href="https://github.com/mortuusars/Exposure/wiki/Content#photograph">Photograph<a></div>
